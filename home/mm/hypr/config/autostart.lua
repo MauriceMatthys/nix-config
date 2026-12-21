@@ -1,0 +1,9 @@
+-- Programs to start together with Hyprland.
+-- The shell (Serpantinum) and the polkit agent aren't here: they are systemd
+-- user services that start with graphical-session.target, which Hyprland
+-- starts itself. Don't add `serpantinumd start` here, or it runs twice.
+--
+-- Add other programs like this:
+-- hl.on("hyprland.start", function()
+--     hl.exec_cmd("some-program")
+-- end)

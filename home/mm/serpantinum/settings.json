@@ -1,0 +1,275 @@
+{
+  "bar": {
+    "position": "top",
+    "width": 87,
+    "height": 40,
+    "style": "fill",
+    "distinctPills": false,
+    "centerByEdges": true,
+    "time": {
+      "format": "HH:mm:ss"
+    },
+    "autohide": false,
+    "autohideTimeout": 1000,
+    "groupColors": {
+      "g_timedate": "#ffb4a9",
+      "g_kb": "#574419"
+    },
+    "modules": {
+      "left": [
+        "left",
+        "workspaces",
+        "media"
+      ],
+      "center": [
+        [
+          "timedate",
+          "info",
+          "weather"
+        ]
+      ],
+      "right": [
+        "tray",
+        [
+          "sysmon",
+          "kb",
+          "wifi",
+          "bt",
+          "vol",
+          "bat"
+        ]
+      ]
+    },
+    "opacity": 100,
+    "menuStyle": "christmas",
+    "workspacesStyle": "christmas-2",
+    "mediaStyle": "christmas",
+    "trayStyle": "christmas",
+    "timeStyle": "christmas",
+    "weatherStyle": "christmas",
+    "sysmonStyle": "christmas",
+    "kbStyle": "christmas",
+    "wifiStyle": "christmas",
+    "btStyle": "christmas",
+    "volStyle": "christmas",
+    "micStyle": "christmas",
+    "batStyle": "christmas",
+    "monitors": [
+      "DP-3"
+    ]
+  },
+  "display": {
+    "monitors": {
+      "eDP-1": {
+        "enabled": true,
+        "scale": 1
+      },
+      "HDMI-A-1": {
+        "enabled": false,
+        "temperature": 45,
+        "auto": true
+      },
+      "DP-3": {
+        "enabled": false,
+        "auto": true,
+        "temperature": 62
+      }
+    }
+  },
+  "dock": {
+    "apps": [
+      {
+        "name": "Kitty",
+        "comment": "Fast, feature-rich, GPU based terminal",
+        "desktop_id": "kitty",
+        "icon": "kitty"
+      },
+      {
+        "name": "Files",
+        "comment": "Access and organize files",
+        "desktop_id": "ski",
+        "icon": "ski"
+      },
+      {
+        "name": "Zen Browser",
+        "comment": "A fast, private and secure web browser built to improve your day-to-day experience.",
+        "desktop_id": "app.zen_browser.zen",
+        "icon": "app.zen_browser.zen"
+      },
+      {
+        "name": "Vesktop",
+        "comment": "Alternative Discord client with Vencord built-in",
+        "desktop_id": "vesktop",
+        "icon": "vesktop"
+      },
+      {
+        "name": "Chromium",
+        "comment": "Access the Internet",
+        "desktop_id": "chromium-browser",
+        "icon": "chromium"
+      },
+      {
+        "name": "Emacs (Client)",
+        "comment": "Edit text",
+        "desktop_id": "emacsclient",
+        "icon": "emacs"
+      }
+    ],
+    "autohide": false,
+    "autohideTimeout": 1000,
+    "background": true,
+    "cascadeScale": false,
+    "editing": false,
+    "elementSize": 44,
+    "enableScrolling": false,
+    "enabled": true,
+    "exclusive": false,
+    "floating": false,
+    "focusRunning": true,
+    "hoverScale": 120,
+    "iconsOnly": false,
+    "maxElements": 7,
+    "maxVisibleElements": 7,
+    "onTop": true,
+    "overrideBoundsCorrection": false,
+    "position": "bottom",
+    "runningScope": "auto",
+    "scrollingElements": 7,
+    "showRunningApps": false,
+    "showRunningIndicators": true,
+    "smartAutohide": true,
+    "visibleElements": 7
+  },
+  "general": {
+    "autoUpdate": true,
+    "avatarPath": "",
+    "language": "en",
+    "location": {
+      "latitude": 50.8868949,
+      "longitude": 3.4231675,
+      "city": "Waregem",
+      "region": "West Flanders",
+      "country_name": "Belgium",
+      "country_code": "BE",
+      "timezone": "Europe/Brussels",
+      "source": "manual",
+      "updated_at": 1797727236
+    },
+    "muteSfx": false,
+    "weatherInterval": 30,
+    "weatherUnit": "metric",
+    "dailyPing": false,
+    "sfxVolume": 100
+  },
+  "idle": {
+    "actions": {
+      "dim": {
+        "command": "",
+        "enabled": true,
+        "id": "dim",
+        "isCustom": false,
+        "mprisInhibit": true,
+        "respectInhibitors": true,
+        "resumeCommand": "",
+        "timeout": 150
+      },
+      "lock": {
+        "command": "",
+        "enabled": true,
+        "id": "lock",
+        "isCustom": false,
+        "mprisInhibit": true,
+        "respectInhibitors": true,
+        "resumeCommand": "",
+        "timeout": 300
+      },
+      "dpms": {
+        "command": "",
+        "enabled": true,
+        "id": "dpms",
+        "isCustom": false,
+        "mprisInhibit": true,
+        "respectInhibitors": true,
+        "resumeCommand": "",
+        "timeout": 450
+      },
+      "suspend": {
+        "id": "suspend",
+        "name": "System Suspend",
+        "timeout": 1200,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "warningTimeout": 30,
+        "warningCommand": "",
+        "isCustom": false,
+        "command": "",
+        "resumeCommand": ""
+      }
+    },
+    "enabled": true,
+    "manualInhibit": false,
+    "caffeineStartTime": 0,
+    "caffeineEndTime": 0
+  },
+  "inputs": {},
+  "launcher": {
+    "searchProvider": "brave"
+  },
+  "notifications": {
+    "dnd": false,
+    "position": "top right",
+    "sound": true,
+    "soundFile": "/nix/store/jk240apzmgwbzc1bnjpfk924ijmi3bml-serpantinum-2.7.4/share/serpantinum/assets/sounds/notifications/Botanica.wav"
+  },
+  "osd": {
+    "horizontalPosition": 50,
+    "verticalPosition": 90
+  },
+  "syspanel": {
+    "clipExpandProgress": 0,
+    "clipExpanded": false,
+    "clipState": 1
+  },
+  "theme": {
+    "activePreset": "Matugen",
+    "borderRadius": 10,
+    "colors": {},
+    "fontFamily": "Adwaita Mono",
+    "matugen": true,
+    "mode": "dark",
+    "blurBackground": true,
+    "blurStyle": "blur",
+    "christmasDecorations": true,
+    "apps": [
+      "bat",
+      "btop",
+      "cava",
+      "emacs",
+      "fastfetch",
+      "firefox",
+      "gtk",
+      "kitty",
+      "qt",
+      "starship",
+      "vim",
+      "vscode",
+      "zen-browser"
+    ]
+  },
+  "wallpaperDir": "/home/mm/Pictures/Wallpapers",
+  "widgets": {
+    "showDistances": true
+  },
+  "weatherAlerts": {
+    "quietHours": false,
+    "dailyForecast": true
+  },
+  "wallpaperSearchProvider": "wallhaven",
+  "lockscreen": {
+    "introMode": "random",
+    "wallpaperBlur": 65,
+    "promptBackdropMode": "desktop"
+  }
+}
+
