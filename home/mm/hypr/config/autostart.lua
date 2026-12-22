@@ -7,3 +7,11 @@
 -- hl.on("hyprland.start", function()
 --     hl.exec_cmd("some-program")
 -- end)
+
+-- Claim the keyring daemon that SDDM started and unlocked at login, so the
+-- session keeps using it. Without this the login daemon was gone later and
+-- apps started a fresh, locked one ("login keyring did not get unlocked").
+-- Same symptom as nixpkgs issue #504370.
+hl.on("hyprland.start", function()
+    hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
+end)
