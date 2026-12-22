@@ -74,7 +74,7 @@
         "enabled": true,
         "auto": true,
         "temperature": 65,
-        "scale": 1
+        "scale": 1.25
       }
     }
   },
