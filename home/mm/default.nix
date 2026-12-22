@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./chromium.nix
     ./emacs.nix
     ./git.nix
     ./hyprland.nix
