@@ -65,14 +65,16 @@
         "scale": 1
       },
       "HDMI-A-1": {
-        "enabled": false,
-        "temperature": 45,
-        "auto": true
+        "enabled": true,
+        "temperature": 65,
+        "auto": true,
+        "scale": 1
       },
       "DP-3": {
-        "enabled": false,
+        "enabled": true,
         "auto": true,
-        "temperature": 62
+        "temperature": 65,
+        "scale": 1
       }
     }
   },
