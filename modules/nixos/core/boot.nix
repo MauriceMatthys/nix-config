@@ -24,7 +24,7 @@ in
         systemd-boot.enable = !cfg.enable;
         # Boot menu entries to keep; also used by lanzaboote. Keeps the ESP from
         # filling up (signed images include the initrd and are large).
-        systemd-boot.configurationLimit = 10;
+        systemd-boot.configurationLimit = 25;
         efi.canTouchEfiVariables = true;
       };
 
