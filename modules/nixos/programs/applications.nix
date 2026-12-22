@@ -29,7 +29,6 @@
       ];
     })
     imv
-    pear-desktop # YouTube Music client (renamed from youtube-music)
     obs-studio
     audacity
     krita
