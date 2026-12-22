@@ -7,6 +7,7 @@
       LC_TIME = "nl_BE.UTF-8";
       LC_MONETARY = "nl_BE.UTF-8";
       LC_MEASUREMENT = "nl_BE.UTF-8";
+      LC_PAPER = "nl_BE.UTF-8";
     };
   };
 
