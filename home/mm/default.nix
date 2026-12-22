@@ -6,7 +6,7 @@
     ./git.nix
     ./hyprland.nix
     ./kitty.nix
-    # ./libreoffice.nix # disabled: build issues, revisit later
+    ./libreoffice.nix
     ./serpantinum.nix
     ./shell.nix
     ./ssh.nix

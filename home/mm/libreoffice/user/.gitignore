@@ -1,0 +1,5 @@
+# LibreOffice's profile folder. Keep only the settings file; everything else
+# (cache, backups, lock files, extensions, recovery data) is local.
+*
+!.gitignore
+!registrymodifications.xcu
