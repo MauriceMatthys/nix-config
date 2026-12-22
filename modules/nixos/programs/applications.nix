@@ -3,9 +3,13 @@
 
 {
   # openFirewall opens LocalSend's port (53317 TCP/UDP) for discovery and transfers.
-  programs.localsend = {
-    enable = true;
-    openFirewall = true;
+  programs = {
+    localsend = {
+      enable = true;
+      openFirewall = true;
+    };
+
+    openlogi.enable = true;
   };
 
   environment.systemPackages = with pkgs; [
