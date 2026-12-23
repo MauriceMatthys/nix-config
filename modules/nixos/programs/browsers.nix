@@ -15,40 +15,41 @@
       DisablePocket = true;
       PasswordManagerEnabled = false;
     };
-    programs.brave = {
-      enable = true;
-      package = pkgs.brave-origin;
+  };
 
-      policies = {
-        # Privacy and telemetry
-        BraveP3AEnabled = false;
-        BraveStatsPingEnabled = false;
-        BraveWebDiscoveryEnabled = false;
-        UserFeedbackAllowed = false;
+  programs.brave = {
+    enable = true;
+    package = pkgs.brave-origin;
 
-        # Remove unnecessary features
-        BraveRewardsDisabled = true;
-        BraveWalletDisabled = true;
-        BraveAIChatEnabled = false;
-        BraveNewsDisabled = true;
-        BraveTalkDisabled = true;
-        BraveVPNDisabled = true;
-        IPFSEnabled = false;
+    policies = {
+      # Privacy and telemetry
+      BraveP3AEnabled = false;
+      BraveStatsPingEnabled = false;
+      BraveWebDiscoveryEnabled = false;
+      UserFeedbackAllowed = false;
 
-        # Security
-        DefaultNotificationsSetting = 2;
-        DefaultGeolocationSetting = 2;
-        DefaultPopupsSetting = 3;
+      # Remove unnecessary features
+      BraveRewardsDisabled = true;
+      BraveWalletDisabled = true;
+      BraveAIChatEnabled = false;
+      BraveNewsDisabled = true;
+      BraveTalkDisabled = true;
+      BraveVPNDisabled = true;
+      IPFSEnabled = false;
 
-        # Privacy protections
-        BraveGlobalPrivacyControlEnabled = true;
-        BraveDebouncingEnabled = true;
-        BraveTrackingQueryParametersFilteringEnabled = true;
+      # Security
+      DefaultNotificationsSetting = 2;
+      DefaultGeolocationSetting = 2;
+      DefaultPopupsSetting = 3;
 
-        # Browser behavior
-        ShowFullUrlsInAddressBar = true;
-        PromptForDownloadLocation = true;
-      };
+      # Privacy protections
+      BraveGlobalPrivacyControlEnabled = true;
+      BraveDebouncingEnabled = true;
+      BraveTrackingQueryParametersFilteringEnabled = true;
+
+      # Browser behavior
+      ShowFullUrlsInAddressBar = true;
+      PromptForDownloadLocation = true;
     };
   };
 
