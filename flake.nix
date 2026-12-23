@@ -27,7 +27,8 @@
     };
   };
 
-  outputs = { nixpkgs, nixpkgs-stable, ... }@inputs:
+  outputs =
+    { nixpkgs, nixpkgs-stable, ... }@inputs:
     let
       system = "x86_64-linux";
       username = "mm";
@@ -37,7 +38,8 @@
         inherit system;
         config.allowUnfree = true;
       };
-    in {
+    in
+    {
       # The name must match networking.hostName so `nh os switch` and
       # `nixos-rebuild switch --flake .` pick it up automatically.
       nixosConfigurations.mm-nixos = nixpkgs.lib.nixosSystem {
@@ -46,6 +48,6 @@
       };
 
       # `nix fmt` formats the whole repo (RFC 166 style).
-      formatter.${system} = nixpkgs.legacyPackages.${system}.nixfmt-tree;
+      formatter.${system} = nixpkgs.legacyPackages.${system}."nixfmt-tree";
     };
 }

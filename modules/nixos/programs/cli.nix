@@ -4,57 +4,59 @@
 {
   environment.variables.EDITOR = "vim";
 
-  environment.systemPackages = with pkgs; [
-    # essentials
-    git
-    delta
-    vim
-    neovim
-    wget
-    curl
-    file
-    fzf
-    tldr
-    fastfetch
-    powershell
+  environment = {
+    systemPackages = with pkgs; [
+      # essentials
+      git
+      delta
+      vim
+      neovim
+      wget
+      curl
+      file
+      fzf
+      tldr
+      fastfetch
+      powershell
 
-    # archives
-    gnutar
-    unzip
-    unar
-    p7zip
-    zstd
+      # archives
+      gnutar
+      unzip
+      unar
+      p7zip
+      zstd
 
-    # GNU utils rust replacements
-    eza
-    fd
-    procs
-    bottom
+      # GNU utils rust replacements
+      eza
+      fd
+      procs
+      bottom
 
-    # system resource monitoring
-    htop
-    btop
+      # system resource monitoring
+      htop
+      btop
 
-    # networking
-    dnsutils
-    nmap
-    speedtest-cli
-    sendme # p2p file sharing
+      # networking
+      dnsutils
+      nmap
+      speedtest-cli
+      sendme # p2p file sharing
 
-    # media
-    yt-dlp
-    ffmpeg
-    imagemagick
+      # media
+      yt-dlp
+      ffmpeg
+      imagemagick
 
-    # android: adb/fastboot. systemd grants device access, no udev rules or
-    # group needed.
-    android-tools
+      # android: adb/fastboot. systemd grants device access, no udev rules or
+      # group needed.
+      android-tools
 
-    # security
-    gnupg
+      # security
+      gnupg
 
-    # backup / cloud storage
-    restic
-    rclone
-  ];
+      # backup / cloud storage
+      restic
+      rclone
+    ];
+  };
 }

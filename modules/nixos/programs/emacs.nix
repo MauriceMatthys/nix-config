@@ -7,65 +7,67 @@
     package = pkgs.emacs-pgtk;
   };
 
-  environment.systemPackages = with pkgs; [
-    ripgrep # built with PCRE2 by default
-    coreutils
-    fd
-    zstd
-    clang
-    cmake
-    gnumake
-    libtool
-    dockerfmt # Dockerfile formatter for Doom's :tools docker (successor of dockfmt)
-    # grip # deprecated
-    pandoc
-    editorconfig-core-c
-    graphviz
+  environment = {
+    systemPackages = with pkgs; [
+      ripgrep # built with PCRE2 by default
+      coreutils
+      fd
+      zstd
+      clang
+      cmake
+      gnumake
+      libtool
+      dockerfmt # Dockerfile formatter for Doom's :tools docker (successor of dockfmt)
+      # grip # deprecated
+      pandoc
+      editorconfig-core-c
+      graphviz
 
-    # shell
-    shfmt
-    shellcheck
-    bash-language-server
-    gdb
+      # shell
+      shfmt
+      shellcheck
+      bash-language-server
+      gdb
 
-    # python
-    (python3.withPackages (
-      ps: with ps; [
-        debugpy
-        pytest
-      ]
-    ))
-    ty # lsp
-    pipenv
-    ruff
+      # python
+      (python3.withPackages (
+        ps: with ps; [
+          debugpy
+          pytest
+        ]
+      ))
+      ty # lsp
+      pipenv
+      ruff
 
-    # rust
-    rustc
-    rust-analyzer
-    cargo
-    rustfmt
-    clippy
-    lldb
+      # rust
+      rustc
+      rust-analyzer
+      cargo
+      rustfmt
+      clippy
+      lldb
 
-    # web
-    nodejs
-    stylelint
-    prettier
-    biome
-    emmet-ls
-    vscode-langservers-extracted
-    typescript-language-server
+      # web
+      nodejs
+      stylelint
+      prettier
+      biome
+      emmet-ls
+      vscode-langservers-extracted
+      typescript-language-server
 
-    # nix
-    nixfmt
-    nixd
-    statix
-    deadnix
+      # nix
+      nixfmt
+      nixd
+      statix
+      deadnix
 
-    # config
-    yaml-language-server
-    dockerfile-language-server
-    marksman
-    taplo
-  ];
+      # config
+      yaml-language-server
+      dockerfile-language-server
+      marksman
+      taplo
+    ];
+  };
 }
