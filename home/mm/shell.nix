@@ -34,6 +34,22 @@ in
         extended = true;
         expireDuplicatesFirst = true;
       };
+
+      syntaxHighlighting = {
+        enable = true;
+        # main: commands/args (default). brackets: matching/unmatched brackets.
+        # pattern: the `patterns` below. root: highlights the line in root shells.
+        highlighters = [ "main" "brackets" "pattern" "root" ];
+        patterns."rm -rf *" = "fg=white,bold,bg=red";
+      };
+    };
+
+    # Ctrl-R: fuzzy history search. Ctrl-T: insert a file path. Alt-C: cd into
+    # a subdirectory. Also enables `**<Tab>` fuzzy completion.
+    fzf = {
+      enable = true;
+      enableZshIntegration = true;
+      enableBashIntegration = true;
     };
 
     # zsh is the login shell (modules/nixos/core/users.nix); bash stays
