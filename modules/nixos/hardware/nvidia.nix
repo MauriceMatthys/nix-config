@@ -1,5 +1,5 @@
 # RTX 2080 (Turing).
-{ config, ... }:
+{ ... }:
 
 {
   services.xserver.videoDrivers = [ "nvidia" ];
@@ -28,8 +28,9 @@
 
       nvidiaSettings = true;
 
-      # Other options: .production, .beta, .latest
-      package = config.boot.kernelPackages.nvidiaPackages.stable;
+      # Driver branch: stable (default), production, new_feature, beta, latest,
+      # bleeding_edge. Don't also set `package`: it overrides `branch`.
+      branch = "stable";
     };
   };
 }
