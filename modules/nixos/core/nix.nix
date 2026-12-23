@@ -4,7 +4,10 @@
   nixpkgs.config.allowUnfree = true;
 
   nix.settings = {
-    experimental-features = [ "nix-command" "flakes" ];
+    experimental-features = [
+      "nix-command"
+      "flakes"
+    ];
     trusted-users = [ username ];
   };
 
@@ -20,6 +23,6 @@
     nix-output-monitor
     nvd
     nixfmt
-    nil
+    nixd
   ];
 }
