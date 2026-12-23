@@ -7,6 +7,7 @@
   environment.systemPackages = with pkgs; [
     # essentials
     git
+    delta
     vim
     neovim
     wget

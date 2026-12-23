@@ -25,29 +25,46 @@
     # shell
     shfmt
     shellcheck
+    bash-language-server
+    gdb
 
     # python
     (python3.withPackages (
       ps: with ps; [
-        black # python formatter
         debugpy
-        pyflakes
-        isort
         pytest
       ]
     ))
+    ty # lsp
     pipenv
+    ruff
 
     # rust
     rustc
     rust-analyzer
     cargo
     rustfmt
+    clippy
+    lldb
 
     # web
     nodejs
-    html-tidy
     stylelint
-    js-beautify
+    prettier
+    biome
+    emmet-ls
+    vscode-langservers-extracted
+
+    # nix
+    nixfmt
+    nixd
+    statix
+    deadnix
+
+    # config
+    yaml-language-server
+    dockerfile-language-server
+    marksman
+    taplo
   ];
 }

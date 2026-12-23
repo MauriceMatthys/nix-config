@@ -22,7 +22,5 @@
   environment.systemPackages = with pkgs; [
     nix-output-monitor
     nvd
-    nixfmt
-    nixd
   ];
 }
