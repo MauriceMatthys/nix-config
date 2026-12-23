@@ -54,6 +54,7 @@
     biome
     emmet-ls
     vscode-langservers-extracted
+    typescript-language-server
 
     # nix
     nixfmt
