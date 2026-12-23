@@ -12,10 +12,9 @@
       "org.jellyfin.JellyfinDesktop" # Jellyfin Desktop (mpv-based; direct-plays AC3/DTS that browsers can't)
     ];
 
-    # Update installed flatpaks weekly in the background.
     update.auto = {
       enable = true;
-      onCalendar = "weekly";
+      onCalendar = "daily";
     };
   };
 }
