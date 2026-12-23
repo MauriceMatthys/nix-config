@@ -45,6 +45,7 @@
     hunspellDicts.nl_NL
     zathura
     galculator
+    proton-drive-cli
 
     # vpn
     proton-vpn
