@@ -28,7 +28,7 @@
       shellcheck
       bash-language-server
       gdb
-      powershell-lsp-server
+      powershell-editor-services
 
       # python
       (python3.withPackages (
