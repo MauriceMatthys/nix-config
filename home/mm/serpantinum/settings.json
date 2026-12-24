@@ -272,7 +272,8 @@
   "lockscreen": {
     "introMode": "random",
     "wallpaperBlur": 65,
-    "promptBackdropMode": "desktop"
+    "promptBackdropMode": "desktop",
+    "attemptLimitEnabled": true,
+    "passwordMaxAttempts": 5
   }
 }
-
