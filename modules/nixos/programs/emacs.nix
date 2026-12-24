@@ -69,6 +69,9 @@
       dockerfile-language-server
       marksman
       taplo
+      lua-language-server
+      lua
+      stylua
     ];
   };
 }
