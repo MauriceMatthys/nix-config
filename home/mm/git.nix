@@ -3,7 +3,7 @@
     enable = true;
     settings.user = {
       name = "Maurice Matthys";
-      email = "rggit.unfocused007@simplelogin.com";
+      email = "git.unfocused007@simplelogin.com";
     };
 
     # Sign commits and tags with the SSH key (see ./ssh.nix). GitHub shows them
