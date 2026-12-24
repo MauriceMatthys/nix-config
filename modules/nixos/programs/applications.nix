@@ -33,7 +33,7 @@
           quack
         ];
       })
-      imv
+      swayimg
       obs-studio
       audacity
       krita
