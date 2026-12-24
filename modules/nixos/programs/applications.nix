@@ -48,10 +48,9 @@
       galculator
       proton-drive-cli
 
-      # remote
+      # vpn
       proton-vpn
       proton-vpn-cli
-      citrix-workspace
 
       # downloads
       varia # download manager
