@@ -222,7 +222,7 @@
     "dnd": false,
     "position": "top right",
     "sound": true,
-    "soundFile": "/nix/store/jk240apzmgwbzc1bnjpfk924ijmi3bml-serpantinum-2.7.4/share/serpantinum/assets/sounds/notifications/Botanica.wav"
+    "soundFile": "/nix/store/6il8vj9mpmpf7rjvjkn6im7c6lyl56lw-serpantinum-2.7.4/share/serpantinum/assets/sounds/notifications/Botanica.wav"
   },
   "osd": {
     "horizontalPosition": 50,
