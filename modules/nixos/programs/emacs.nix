@@ -28,6 +28,7 @@
       shellcheck
       bash-language-server
       gdb
+      powershell-lsp-server
 
       # python
       (python3.withPackages (
