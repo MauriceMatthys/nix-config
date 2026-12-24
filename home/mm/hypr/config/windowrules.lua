@@ -4,5 +4,5 @@ hl.window_rule({
     match = {
         class = "^(vesktop)$",
     },
-    workspace = "1",
+    workspace = "1 silent",
 })
