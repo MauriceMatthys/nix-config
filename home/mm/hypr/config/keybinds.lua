@@ -69,6 +69,10 @@ for i = 1, 10 do
     hl.bind(mainMod .. " + SHIFT + " .. key, run("serpantinum msg workspace " .. ws .. " move"))
 end
 
+-- Cycle workspaces
+hl.bind(mainMod .. " + TAB", hl.dsp.focus({ workspace = "e+1" }))
+hl.bind(mainMod .. " + SHIFT + TAB", hl.dsp.focus({ workspace = "e-1" }))
+
 -- Screenshots
 hl.bind("Print", run("serpantinum screenshot")) -- region
 hl.bind("SHIFT + Print", run("serpantinum screenshot --edit")) -- region, then edit in Satty
