@@ -6,3 +6,14 @@ hl.window_rule({
     },
     workspace = "1 silent",
 })
+
+-- Picture-in-Picture: Workspace 1, floating, 854x480
+hl.window_rule({
+    name = "picture-in-picture",
+    match = {
+        title = "^(Picture-in-Picture)$",
+    },
+    workspace = "1 silent",
+    float = true,
+    size = "854 480",
+})
