@@ -13,7 +13,8 @@
     "autohideTimeout": 1000,
     "groupColors": {
       "g_timedate": "#ffb4a9",
-      "g_kb": "#574419"
+      "g_kb": "#574419",
+      "g_sysmon": "#9ccbfb"
     },
     "modules": {
       "left": [
@@ -31,6 +32,7 @@
       "right": [
         "tray",
         [
+          "p:serpantinum.phone-connect/phone",
           "sysmon",
           "kb",
           "wifi",
@@ -56,6 +58,10 @@
     "batStyle": "classic",
     "monitors": [
       "DP-3"
+    ],
+    "menuItems": [
+      "settings",
+      "launcher"
     ]
   },
   "display": {
@@ -275,5 +281,13 @@
     "promptBackdropMode": "desktop",
     "attemptLimitEnabled": true,
     "passwordMaxAttempts": 5
+  },
+  "plugins": {
+    "serpantinum.phone-connect": {
+      "enabled": true,
+      "settings": {
+        "hideOffline": true
+      }
+    }
   }
 }
