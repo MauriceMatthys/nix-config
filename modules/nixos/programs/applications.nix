@@ -10,6 +10,11 @@
     };
 
     openlogi.enable = true;
+
+    kdeconnect = {
+      enable = true;
+      openFirewall = true;
+    };
   };
 
   environment = {
