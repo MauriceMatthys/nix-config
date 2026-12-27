@@ -8,7 +8,6 @@
       "nix-command"
       "flakes"
     ];
-    trusted-users = [ username ];
   };
 
   # Also sets NH_FLAKE, so `nh os switch` needs no path.
