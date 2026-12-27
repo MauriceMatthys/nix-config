@@ -61,7 +61,8 @@
     ],
     "menuItems": [
       "settings",
-      "launcher"
+      "launcher",
+      "p:blueberry.keybinds/editor"
     ]
   },
   "display": {
@@ -288,6 +289,10 @@
       "settings": {
         "hideOffline": false
       },
+      "revoked": []
+    },
+    "blueberry.keybinds": {
+      "enabled": true
     }
   }
 }
