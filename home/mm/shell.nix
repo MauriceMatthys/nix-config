@@ -120,6 +120,20 @@ in
         batwatch
       ];
     };
+
+    # when you cd into a dir with a .envrc file you can specify in that file what gets loaded exactly
+    # e.g.:
+    # cd my-project
+    # echo "use nix" > .envrc    # for shell.nix or default.nix
+    # or: echo "use flake" > .envrc    # for a flake.nix dev shell
+    # direnv allow
+    #
+    direnv = {
+      enable = true;
+      nix-direnv.enable = true;
+      enableZshIntegration = true;
+    };
+
   };
 
   # ~/.config/starship.toml is a normal, writable file outside the repo.
