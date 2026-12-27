@@ -6,7 +6,11 @@
     isNormalUser = true;
     description = "MM";
     shell = pkgs.zsh;
-    extraGroups = [ "networkmanager" "wheel" "input" "uinput" "docker" ];
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+      "docker"
+    ];
   };
 
   # Login shell must be enabled system-wide; the user config is in home-manager.
