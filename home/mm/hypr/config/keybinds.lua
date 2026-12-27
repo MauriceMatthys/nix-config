@@ -7,7 +7,7 @@ local browser = "flatpak run app.zen_browser.zen" -- Zen Browser (Flatpak)
 local fileManager = "ski" -- Ski, Serpantinum's file manager
 
 local function run(cmd)
-    return hl.dsp.exec_cmd(cmd)
+	return hl.dsp.exec_cmd(cmd)
 end
 
 -- Apps
@@ -17,19 +17,19 @@ hl.bind(mainMod .. " + E", run(fileManager))
 
 -- Shell panels
 local panels = {
-    D = "launcher",
-    H = "guide", -- settings and keybind cheat sheet
-    W = "wallpaper",
-    B = "system", -- system / power menu
-    N = "network", -- Wi-Fi and Bluetooth
-    V = "volume",
-    M = "music", -- music and equalizer
-    S = "calendar",
-    C = "clipboard",
-    A = "autohide", -- toggle bar auto-hide
+	D = "launcher",
+	H = "guide", -- settings and keybind cheat sheet
+	W = "wallpaper",
+	B = "system", -- system / power menu
+	N = "network", -- Wi-Fi and Bluetooth
+	V = "volume",
+	M = "music", -- music and equalizer
+	S = "calendar",
+	C = "clipboard",
+	A = "autohide", -- toggle bar auto-hide
 }
 for key, panel in pairs(panels) do
-    hl.bind(mainMod .. " + " .. key, run("serpantinum msg toggle " .. panel))
+	hl.bind(mainMod .. " + " .. key, run("serpantinum msg toggle " .. panel))
 end
 
 hl.bind(mainMod .. " + L", run("serpantinum lock"), { locked = true })
@@ -63,10 +63,10 @@ hl.bind(mainMod .. " + SHIFT + Down", hl.dsp.window.resize({ x = 0, y = 50, rela
 -- Workspaces 1-10 (key 0 is workspace 10). Routed through the shell so the
 -- bar's workspace indicator stays in sync.
 for i = 1, 10 do
-    local key = tostring(i % 10)
-    local ws = tostring(i)
-    hl.bind(mainMod .. " + " .. key, run("serpantinum msg workspace " .. ws))
-    hl.bind(mainMod .. " + SHIFT + " .. key, run("serpantinum msg workspace " .. ws .. " move"))
+	local key = tostring(i % 10)
+	local ws = tostring(i)
+	hl.bind(mainMod .. " + " .. key, run("serpantinum msg workspace " .. ws))
+	hl.bind(mainMod .. " + SHIFT + " .. key, run("serpantinum msg workspace " .. ws .. " move"))
 end
 
 -- Cycle workspaces
