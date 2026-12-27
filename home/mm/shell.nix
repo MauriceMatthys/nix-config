@@ -1,4 +1,9 @@
-{ config, lib, pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 let
   # Starting point for ~/.config/starship.toml, see home.activation.starshipConfig.
@@ -39,7 +44,12 @@ in
         enable = true;
         # main: commands/args (default). brackets: matching/unmatched brackets.
         # pattern: the `patterns` below. root: highlights the line in root shells.
-        highlighters = [ "main" "brackets" "pattern" "root" ];
+        highlighters = [
+          "main"
+          "brackets"
+          "pattern"
+          "root"
+        ];
         patterns."rm -rf *" = "fg=white,bold,bg=red";
       };
     };
@@ -74,7 +84,12 @@ in
 
     bat = {
       enable = true;
-      extraPackages = with pkgs.bat-extras; [ batdiff batman batgrep batwatch ];
+      extraPackages = with pkgs.bat-extras; [
+        batdiff
+        batman
+        batgrep
+        batwatch
+      ];
     };
   };
 
