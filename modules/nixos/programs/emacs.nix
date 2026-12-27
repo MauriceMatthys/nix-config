@@ -22,6 +22,7 @@
       pandoc
       editorconfig-core-c
       graphviz
+      texliveFull
 
       # shell
       shfmt
