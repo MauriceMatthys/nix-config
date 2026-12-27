@@ -11,6 +11,7 @@
     ./serpantinum.nix
     ./shell.nix
     ./ssh.nix
+    ./swayimg.nix
   ];
 
   home.username = username;
