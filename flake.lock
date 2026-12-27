@@ -185,11 +185,11 @@
         "ski": "ski"
       },
       "locked": {
-        "lastModified": 1798067994,
-        "narHash": "sha256-LPy29t4gmtfjyPpzmZowa4MI4yHCf3usFJFmUbg6IwI=",
+        "lastModified": 1798370163,
+        "narHash": "sha256-4iyqgXuyTm3f5W5fDKChsnGK7t3MombtHsyvkIqhBTI=",
         "owner": "ilyamiro",
         "repo": "serpantinum",
-        "rev": "b7a5dbccc7ac7a46183e669310bd9b82f13116f7",
+        "rev": "0ad9a858d46c3d36f199d778235252eaf33868d7",
         "type": "github"
       },
       "original": {
@@ -217,11 +217,11 @@
     "ski": {
       "flake": false,
       "locked": {
-        "lastModified": 1797883748,
-        "narHash": "sha256-DXynS+CwSWf9kKDa4aYogkml9E/CycrLTGNSrOWIjho=",
+        "lastModified": 1798228154,
+        "narHash": "sha256-3PkfRdG0jhw+8P66eZL2U8Hbe7r8oIdHBXMwdu8UejE=",
         "owner": "ilyamiro",
         "repo": "Ski",
-        "rev": "78ef3766a9e987b1402905eee2dadb5754f04d02",
+        "rev": "b2e7e2537c542929e6df70350e44a5d614457187",
         "type": "github"
       },
       "original": {
