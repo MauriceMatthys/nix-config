@@ -286,8 +286,8 @@
     "serpantinum.phone-connect": {
       "enabled": true,
       "settings": {
-        "hideOffline": true
-      }
+        "hideOffline": false
+      },
     }
   }
 }
