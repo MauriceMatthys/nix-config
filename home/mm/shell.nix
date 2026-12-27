@@ -52,6 +52,11 @@ in
         ];
         patterns."rm -rf *" = "fg=white,bold,bg=red";
       };
+
+      initContent = ''
+        # Case-insensitive completion, both lowercase and uppercase input
+        zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
+      '';
     };
 
     # Ctrl-R: fuzzy history search. Ctrl-T: insert a file path. Alt-C: cd into
