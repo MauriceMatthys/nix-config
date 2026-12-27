@@ -18,7 +18,6 @@ in
 
 {
   home.shellAliases = {
-    ll = "ls -la";
     cat = "bat";
     man = "batman";
     bgrep = "batgrep";
@@ -52,11 +51,36 @@ in
         ];
         patterns."rm -rf *" = "fg=white,bold,bg=red";
       };
+      # Order 600: after compinit, before autosuggestions and syntax highlighting
+      initContent = lib.mkOrder 600 ''
+        source ${pkgs.zsh-fzf-tab}/share/fzf-tab/fzf-tab.plugin.zsh
 
-      initContent = ''
-        # Case-insensitive completion, both lowercase and uppercase input
+        # Disable zsh's own completion menu so fzf-tab takes over
+        zstyle ':completion:*' menu no
+
         zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
+        zstyle ':completion:*' list-colors "''${(s.:.)LS_COLORS}"
+
+        # Preview directories with eza and files with bat
+        zstyle ':fzf-tab:complete:*:*' fzf-preview \
+          'if [[ -d $realpath ]]; then
+             eza --tree --color=always $realpath | head -200
+           elif [[ -f $realpath ]]; then
+             bat -n --color=always --line-range :500 $realpath
+           fi'
+
+        # Keep the fzf-tab window at least 20 lines tall
+        zstyle ':fzf-tab:*' fzf-min-height 20
+
+        # Press Esc twice to put sudo in front of the command
+        source ${pkgs.oh-my-zsh}/share/oh-my-zsh/plugins/sudo/sudo.plugin.zsh
       '';
+    };
+
+    # Creates the ls, ll, la, lt and lla aliases
+    eza = {
+      enable = true;
+      colors = "auto";
     };
 
     # Ctrl-R: fuzzy history search. Ctrl-T: insert a file path. Alt-C: cd into

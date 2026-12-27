@@ -26,7 +26,6 @@
       zstd
 
       # GNU utils rust replacements
-      eza
       fd
       procs
       bottom
