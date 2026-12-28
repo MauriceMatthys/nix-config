@@ -12,12 +12,12 @@ end
 
 -- Apps
 hl.bind(mainMod .. " + RETURN", run(terminal))
-hl.bind(mainMod .. " + F", run(browser))
+hl.bind(mainMod .. " + Z", run(browser))
 hl.bind(mainMod .. " + E", run(fileManager))
 
 -- Shell panels
 local panels = {
-	D = "launcher",
+	Space = "launcher",
 	H = "guide", -- settings and keybind cheat sheet
 	W = "wallpaper",
 	B = "system", -- system / power menu
@@ -37,8 +37,8 @@ hl.bind(mainMod .. " + R", run("serpantinum reload"))
 
 -- Windows
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
-hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.float({ action = "toggle" }))
-hl.bind(mainMod .. " + ALT + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
+hl.bind("SUPER + F", hl.dsp.window.float({ action = "toggle" }))
+hl.bind("ALT + RETURN", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
