@@ -17,8 +17,11 @@
   # `cursor = { no_hardware_cursors = true }` to hl.config in
   # home/mm/hypr/config/settings.lua (WLR_NO_HARDWARE_CURSORS is ignored).
 
-  # Hint electron apps to use wayland
-  environment.sessionVariables.NIXOS_OZONE_WL = "1";
+  # Hint electron apps to use wayland and set session type
+  environment.sessionVariables = {
+    NIXOS_OZONE_WL = "1";
+    XDG_SESSION_TYPE = "wayland";
+  };
 
   # The bar, launcher, notifications, lock screen, wallpaper, night light,
   # clipboard history, power menu and idle locking come from Serpantinum (./serpantinum.nix).

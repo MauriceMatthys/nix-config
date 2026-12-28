@@ -14,4 +14,5 @@
 -- Same symptom as nixpkgs issue #504370.
 hl.on("hyprland.start", function()
 	hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
+	hl.exec_cmd("systemctl --user set-environment XDG_SESSION_TYPE=wayland")
 end)
