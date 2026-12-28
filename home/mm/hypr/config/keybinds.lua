@@ -92,3 +92,5 @@ hl.bind("XF86AudioPrev", run("playerctl previous"), { locked = true })
 -- Vesktop voice controls
 hl.bind("Pause", run("vesktop --run-shortcut toggleDeafen"), { locked = true })
 hl.bind("Scroll_Lock", run("vesktop --run-shortcut toggleMute"), { locked = true })
+-- blueberry.keybinds {"name": "serpantinum plugin ipc blueberry.keybinds toggleEditor", "group": 1}
+hl.bind("SUPER + K", hl.dsp.exec_cmd("serpantinum plugin ipc blueberry.keybinds toggleEditor"))
