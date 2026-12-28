@@ -23,6 +23,7 @@ in
     bgrep = "batgrep";
     bdiff = "batdiff";
     update = "nh os switch";
+    tt = "gio trash";
   };
 
   programs = {
