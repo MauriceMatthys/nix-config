@@ -20,11 +20,9 @@
   environment = {
     systemPackages = with pkgs; [
       # communication
-      discord
       vesktop
       telegram-desktop
       simplex-chat-desktop
-      thunderbird
       protonmail-desktop
 
       # media

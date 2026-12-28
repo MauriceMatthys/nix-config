@@ -16,6 +16,7 @@
       fzf
       tldr
       fastfetch
+      fetch
       powershell
 
       # archives
