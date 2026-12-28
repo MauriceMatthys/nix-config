@@ -12,6 +12,7 @@
     ./shell.nix
     ./ssh.nix
     ./swayimg.nix
+    ./vesktop.nix
   ];
 
   home.username = username;
