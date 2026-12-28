@@ -273,7 +273,8 @@
   },
   "weatherAlerts": {
     "quietHours": false,
-    "dailyForecast": true
+    "dailyForecast": true,
+    "governmentWarnings": true
   },
   "wallpaperSearchProvider": "wallhaven",
   "lockscreen": {
