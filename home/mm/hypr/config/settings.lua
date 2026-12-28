@@ -31,6 +31,9 @@ hl.config({
 		disable_hyprland_logo = true,
 		disable_splash_rendering = true,
 	},
+	xwayland = {
+		force_zero_scaling = true,
+	},
 	-- NVIDIA: uncomment if the cursor disappears or flickers.
 	-- cursor = { no_hardware_cursors = true },
 })
