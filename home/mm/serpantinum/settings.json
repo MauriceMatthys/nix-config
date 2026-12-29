@@ -317,6 +317,16 @@
     },
     "blueberry.keybinds": {
       "enabled": true
+    },
+    "serpantinum.cursors": {
+      "enabled": true,
+      "settings": {
+        "size": 28,
+        "chosen": {
+          "design": "android"
+        },
+        "mode": "shell"
+      }
     }
   }
 }
