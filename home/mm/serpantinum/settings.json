@@ -332,4 +332,10 @@
     }
   },
   "screenshotSubfolder": "%Y-%m",
+  "wallpaperPicker": {
+    "style": "grid"
+  },
+  "wallpaperCarousel": {
+    "enabled": true
+  }
 }
