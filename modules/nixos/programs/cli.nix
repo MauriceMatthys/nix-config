@@ -38,7 +38,7 @@
       dnsutils
       nmap
       speedtest-cli
-      sendme # p2p file sharing
+      croc # p2p file sharing
 
       # media
       yt-dlp
