@@ -17,3 +17,9 @@ hl.window_rule({
 	float = true,
 	size = "854 480",
 })
+
+-- Satty: Fullscreen
+hl.window_rule({
+	match = { class = "com.gabm.satty" },
+	maximize = true,
+})
