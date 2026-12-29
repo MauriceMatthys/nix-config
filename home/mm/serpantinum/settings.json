@@ -330,5 +330,6 @@
         "mode": "shell"
       }
     }
-  }
+  },
+  "screenshotSubfolder": "%Y-%m"
 }
