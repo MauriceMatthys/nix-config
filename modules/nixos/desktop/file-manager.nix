@@ -7,9 +7,6 @@
   services.tumbler.enable = true; # thumbnails
 
   environment.systemPackages = with pkgs; [
-    nemo-with-extensions
-    ffmpegthumbnailer # thumbnailer for nemo
-    ranger
     yazi
     kdePackages.filelight
   ];
