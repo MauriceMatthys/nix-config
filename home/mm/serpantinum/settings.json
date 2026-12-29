@@ -14,7 +14,8 @@
     "groupColors": {
       "g_timedate": "#ffb4a9",
       "g_kb": "#574419",
-      "g_sysmon": "#9ccbfb"
+      "g_sysmon": "#9ccbfb",
+      "g_p:serpantinum.phone-connect/phone": "#cba6f7"
     },
     "modules": {
       "left": [
@@ -229,11 +230,12 @@
     "dnd": false,
     "position": "top right",
     "sound": true,
-    "soundFile": "/nix/store/8kxh5333n4gjn3c11l44hxm1nirkai32-serpantinum-2.8.0/share/serpantinum/assets/sounds/notifications/Botanica.wav"
+    "soundFile": "/nix/store/di38c7kfc9zz440fa5xyhbx3hm60palx-serpantinum-2.8.2/share/serpantinum/assets/sounds/notifications/Botanica.wav"
   },
   "osd": {
     "horizontalPosition": 50,
-    "verticalPosition": 90
+    "verticalPosition": 90,
+    "showKeyboardLayout": true
   },
   "syspanel": {
     "clipExpandProgress": 0,
