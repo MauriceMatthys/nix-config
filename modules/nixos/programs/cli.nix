@@ -24,6 +24,7 @@
       unar
       p7zip
       zstd
+      ouch-rar
 
       # GNU utils rust replacements
       fd
