@@ -50,6 +50,11 @@
       zathura
       galculator
       proton-drive-cli
+      photocraft
+      pdfcraft
+      wordcraft
+      deckcraft
+      gridcraft
 
       # vpn
       pkgs-stable.proton-vpn
