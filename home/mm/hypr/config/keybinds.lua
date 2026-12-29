@@ -75,7 +75,7 @@ hl.bind(mainMod .. " + SHIFT + TAB", hl.dsp.focus({ workspace = "e-1" }))
 
 -- Screenshots
 hl.bind("Print", run("serpantinum screenshot")) -- region
-hl.bind("SHIFT + Print", run("serpantinum screenshot --edit")) -- region, then edit in Satty
+hl.bind("SHIFT + Print", run("serpantinum screenshot --edit")) -- region, then edit
 hl.bind(mainMod .. " + Print", run("serpantinum screenshot --full"))
 hl.bind(mainMod .. " + SHIFT + Print", run("serpantinum screenshot --full --edit"))
 
