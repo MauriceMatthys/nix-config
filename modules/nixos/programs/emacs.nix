@@ -41,6 +41,7 @@
       ty # lsp
       pipenv
       ruff
+      uv
 
       # rust
       rustc
