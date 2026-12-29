@@ -29,6 +29,7 @@
       shellcheck
       bash-language-server
       gdb
+      powershell
       powershell-editor-services
 
       # python

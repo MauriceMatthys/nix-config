@@ -17,7 +17,6 @@
       tldr
       fastfetch
       fetch
-      powershell
 
       # archives
       gnutar
