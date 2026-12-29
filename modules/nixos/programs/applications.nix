@@ -1,5 +1,5 @@
 # General desktop applications.
-{ pkgs, ... }:
+{ pkgs, pkgs-stable, ... }:
 
 {
   # openFirewall opens LocalSend's port (53317 TCP/UDP) for discovery and transfers.
@@ -52,7 +52,7 @@
       proton-drive-cli
 
       # vpn
-      proton-vpn
+      pkgs-stable.proton-vpn
       proton-vpn-cli
 
       # downloads
