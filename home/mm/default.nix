@@ -2,7 +2,6 @@
 
 {
   imports = [
-    ./chromium.nix
     ./emacs.nix
     ./git.nix
     ./hyprland.nix
@@ -12,7 +11,6 @@
     ./shell.nix
     ./ssh.nix
     ./swayimg.nix
-    ./vesktop.nix
   ];
 
   home.username = username;
