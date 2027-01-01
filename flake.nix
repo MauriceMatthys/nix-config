@@ -17,6 +17,15 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Flake outputs are built from the modules in ./modules: flake-parts provides
+    # the module system, import-tree imports every .nix file there except paths
+    # containing "/_".
+    flake-parts = {
+      url = "github:hercules-ci/flake-parts";
+      inputs.nixpkgs-lib.follows = "nixpkgs";
+    };
+    import-tree.url = "github:denful/import-tree";
+
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
 
     # Desktop shell (bar, launcher, notifications, lock screen).
@@ -28,26 +37,5 @@
   };
 
   outputs =
-    { nixpkgs, nixpkgs-stable, ... }@inputs:
-    let
-      system = "x86_64-linux";
-      username = "mm";
-
-      # Packages from the stable channel, available to modules as `pkgs-stable`.
-      pkgs-stable = import nixpkgs-stable {
-        inherit system;
-        config.allowUnfree = true;
-      };
-    in
-    {
-      # The name must match networking.hostName so `nh os switch` and
-      # `nixos-rebuild switch --flake .` pick it up automatically.
-      nixosConfigurations.mm-nixos = nixpkgs.lib.nixosSystem {
-        specialArgs = { inherit inputs username pkgs-stable; };
-        modules = [ ./hosts/mm-nixos ];
-      };
-
-      # `nix fmt` formats the whole repo (RFC 166 style).
-      formatter.${system} = nixpkgs.legacyPackages.${system}."nixfmt-tree";
-    };
+    inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);
 }
