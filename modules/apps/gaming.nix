@@ -8,7 +8,12 @@
         gamescopeSession.enable = true;
         remotePlay.openFirewall = true;
         localNetworkGameTransfers.openFirewall = true;
-        extraCompatPackages = [ pkgs.proton-ge-bin ];
+        extraCompatPackages = with pkgs; [
+          proton-ge-bin
+          proton-cachyos-bin
+          proton-wineland-v3-bin
+          proton-wineland-wow64-bin
+        ];
         protontricks.enable = true;
       };
 
