@@ -1,5 +1,5 @@
 # Host: desktop PC (Ryzen 7 2700X, RTX 2080).
-# Only machine-specific settings live here; everything reusable is in ../../modules.
+# Only machine-specific settings live here; everything reusable is in ../../modules/_nixos.
 {
   inputs,
   username,
@@ -10,12 +10,12 @@
 {
   imports = [
     ./hardware-configuration.nix
-    ../../modules/nixos
+    ../../modules/_nixos
     inputs.home-manager.nixosModules.home-manager
   ];
 
   # Same machine as MM-Desktop (other OS on another partition).
-  # Keep in sync with the nixosConfigurations name in flake.nix.
+  # Keep in sync with the nixosConfigurations name in modules/hosts/mm-nixos.nix.
   networking.hostName = "mm-nixos";
 
   # Off for the first install. After the first boot:
@@ -42,7 +42,7 @@
     }
   ];
 
-  # Corsair K70 RGB MK.2, remapped by modules/nixos/services/kanata.nix.
+  # Corsair K70 RGB MK.2, remapped by modules/_nixos/services/kanata.nix.
   # Check the path with `ls /dev/input/by-id/` if Kanata doesn't start.
   services.kanata.keyboards.internalKeyboard.devices = [
     "/dev/input/by-id/usb-Corsair_CORSAIR_K70_RGB_MK.2_Mechanical_Gaming_Keyboard_0A02A00EAF1AA00159B55357F5001BC2-event-kbd"
