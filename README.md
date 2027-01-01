@@ -10,7 +10,6 @@ modules/profiles/   base, desktop and apps: bundles of features
 modules/base/       features every host gets
 modules/desktop/    graphical session (with the Hyprland and Serpantinum config folders)
 modules/apps/       applications
-modules/dev/        developer conveniences
 modules/hardware/   hardware and boot features
 modules/services/   background services
 ```
