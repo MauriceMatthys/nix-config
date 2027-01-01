@@ -36,6 +36,7 @@ in
       gaming
       docker
       syncthing
+      hex-smb
     ]);
 
     # Same machine as MM-Desktop (other OS on another partition).

@@ -87,6 +87,16 @@ The full list is in `modules/desktop/hyprland/hypr/config/keybinds.lua`.
 Update the shell with `nix flake update serpantinum`, then `nh os switch`. Its
 "update available" notice can't update a Nix install itself.
 
+## Misc
+
+### Create passwd file for hex shares
+
+If `modules/services/hex-smb` is enabled.
+``` sh
+sudo install -m 600 /dev/null /etc/nixos/smb-credentials
+sudoedit /etc/nixos/smb-credentials
+```
+
 ## Secure Boot (after the first boot)
 
 Lanzaboote is off until keys exist; systemd-boot is used until then.
