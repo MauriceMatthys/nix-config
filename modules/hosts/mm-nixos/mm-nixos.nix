@@ -72,6 +72,32 @@ in
       "/dev/input/by-id/usb-Corsair_CORSAIR_K70_RGB_MK.2_Mechanical_Gaming_Keyboard_0A02A00EAF1AA00159B55357F5001BC2-event-kbd"
     ];
 
+    # Audio outputs of this machine's devices.
+    services.pipewire.wireplumber.extraConfig."51-audio-outputs" = {
+      "monitor.alsa.rules" = [
+        # Hide the microphone's headphone output (not the mic itself)
+        {
+          matches = [
+            {
+              "node.description" = "fifine Microphone Analog Stereo";
+              "media.class" = "Audio/Sink";
+            }
+          ];
+          actions.update-props."node.disabled" = true;
+        }
+        # Prefer the DAC over the onboard and HDMI outputs
+        {
+          matches = [
+            {
+              "node.description" = "Fosi Audio K5 Pro Analog Stereo";
+              "media.class" = "Audio/Sink";
+            }
+          ];
+          actions.update-props."priority.session" = 2000;
+        }
+      ];
+    };
+
     home-manager.users.${username} = {
       # Home Manager release of the first install. Leave it as is after
       # installing; don't bump it without reading the release notes.

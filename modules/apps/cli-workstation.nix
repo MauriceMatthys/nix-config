@@ -30,10 +30,6 @@
 
         # security
         gnupg
-
-        # backup / cloud storage
-        restic
-        rclone
       ];
     };
 }
