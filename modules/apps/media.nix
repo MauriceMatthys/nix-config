@@ -36,14 +36,15 @@
             thumbfast
             cutter
             quack
-            uosc # controls that show thumbfast's previews
+            modernz
+            # uosc use either modernz or uosc
           ];
           config = {
             keep-open = "yes"; # pause on the last frame
             save-position-on-quit = true;
             hwdec = "auto-safe"; # decode on the GPU when it's safe to
             osc = "no"; # uosc replaces the built-in controls
-            osd-bar = "no";
+            #osd-bar = "no"; comment out when using modernz
           };
         };
       }
