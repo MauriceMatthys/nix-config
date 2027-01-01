@@ -4,11 +4,15 @@ NixOS flake for a desktop PC (Ryzen 7 2700X, RTX 2080) with Hyprland and Home Ma
 
 ```
 flake.nix
-hosts/mm-nixos/       machine-specific settings + hardware-configuration.nix
-modules/nixos/        system modules (core, hardware, desktop, programs, services)
-home/mm/              Home Manager config for user mm
-home/mm/hypr/         Hyprland config (Lua), linked to ~/.config/hypr
-home/mm/serpantinum/  Serpantinum settings, linked to ~/.config/serpantinum
+modules/flake/      flake-parts setup and formatter
+modules/hosts/      one folder per machine: its settings and hardware file
+modules/profiles/   base, desktop and apps: bundles of features
+modules/base/       features every host gets
+modules/desktop/    graphical session (with the Hyprland and Serpantinum config folders)
+modules/apps/       applications
+modules/dev/        developer conveniences
+modules/hardware/   hardware and boot features
+modules/services/   background services
 ```
 
 ## Fresh install
@@ -16,7 +20,7 @@ home/mm/serpantinum/  Serpantinum settings, linked to ~/.config/serpantinum
 1. Boot the NixOS 26.11 installer and install with the graphical installer:
    - user name **mm** (the password you set there is kept),
    - **encrypt the system** (LUKS),
-   - **no swap** (a 16 GB swap file is declared in `hosts/mm-nixos/default.nix`),
+   - **no swap** (a 16 GB swap file is declared in `modules/hosts/mm-nixos/mm-nixos.nix`),
    - EFI partition of at least 1 GB if you partition manually.
 2. Reboot into the new system and get the config:
 
@@ -29,8 +33,8 @@ home/mm/serpantinum/  Serpantinum settings, linked to ~/.config/serpantinum
 3. Use the hardware config the installer generated:
 
    ```sh
-   cp /etc/nixos/hardware-configuration.nix hosts/mm-nixos/
-   grep -n luks /etc/nixos/configuration.nix   # copy any lines this finds into hosts/mm-nixos/default.nix
+   cp /etc/nixos/hardware-configuration.nix modules/hosts/mm-nixos/_hardware-configuration.nix
+   grep -n luks /etc/nixos/configuration.nix   # copy any lines this finds into modules/hosts/mm-nixos/mm-nixos.nix
    git add -A                                  # flakes only see files tracked by git
    ```
 
@@ -52,7 +56,7 @@ home/mm/serpantinum/  Serpantinum settings, linked to ~/.config/serpantinum
 [Serpantinum](https://serpantinum.dev) is the desktop shell: bar, launcher,
 notifications, lock screen, wallpaper, night light, clipboard history and the
 audio equalizer. SDDM, with Serpantinum's Material You theme, logs you in and starts
-Hyprland (set `custom.greeter = "tuigreet";` in `hosts/mm-nixos/default.nix` for the
+Hyprland (set `custom.greeter = "tuigreet";` in `modules/hosts/mm-nixos/mm-nixos.nix` for the
 text login instead). Hyprland starts
 `graphical-session.target`, which starts the shell and the polkit agent as
 systemd user services (`systemctl --user status serpantinum`).
@@ -60,9 +64,9 @@ systemd user services (`systemctl --user status serpantinum`).
 Two folders are linked from the repo checkout instead of the Nix store, so they
 stay writable and changes apply without a rebuild. Commit them like any other file:
 
-- `home/mm/hypr/`: Hyprland's Lua config. Keybinds are in `config/keybinds.lua`,
+- `modules/desktop/hyprland/hypr/`: Hyprland's Lua config. Keybinds are in `config/keybinds.lua`,
   monitors in `config/monitors.lua`.
-- `home/mm/serpantinum/`: what the settings window (Super+H) saves.
+- `modules/desktop/serpantinum/config/`: what the settings window (Super+H) saves.
 
 The links point into `~/.dotfiles/nix-config` (the `nh` path), so keep the repo there.
 
@@ -79,7 +83,7 @@ nh os switch                                  # also adds serpantinum to flake.l
 
 Then log out and back in. Main keys: Super+Enter terminal, Super+D launcher,
 Super+H settings, Super+F Zen, Super+E Ski, Super+L lock, Super+B power menu.
-The full list is in `home/mm/hypr/config/keybinds.lua`.
+The full list is in `modules/desktop/hyprland/hypr/config/keybinds.lua`.
 
 Update the shell with `nix flake update serpantinum`, then `nh os switch`. Its
 "update available" notice can't update a Nix install itself.
@@ -89,7 +93,7 @@ Update the shell with `nix flake update serpantinum`, then `nh os switch`. Its
 Lanzaboote is off until keys exist; systemd-boot is used until then.
 
 1. `sudo sbctl create-keys` (keys go to `/var/lib/sbctl`).
-2. Set `custom.secureBoot.enable = true;` in `hosts/mm-nixos/default.nix`, then `nh os switch`.
+2. Set `custom.secureBoot.enable = true;` in `modules/hosts/mm-nixos/mm-nixos.nix`, then `nh os switch`.
 3. `sudo sbctl verify`: the `.efi` files under `/boot/EFI/Linux` and `/boot/EFI/BOOT` must be signed.
    Unsigned `bzImage` files are expected.
 4. Reboot into the BIOS and put Secure Boot in **setup mode**. On MSI:
@@ -130,7 +134,7 @@ Before you start:
 
    ```sh
    lsblk -f                         # the crypto_LUKS partition, e.g. /dev/nvme0n1p2
-   grep luks hosts/mm-nixos/hardware-configuration.nix
+   grep luks modules/hosts/mm-nixos/_hardware-configuration.nix
    ```
 
 2. Add a recovery key and **store it off the machine** (password manager, paper). You need
@@ -140,7 +144,7 @@ Before you start:
    sudo systemd-cryptenroll --recovery-key /dev/nvme0n1p2
    ```
 
-3. In `hosts/mm-nixos/default.nix` set `custom.tpmUnlock.enable = true;` and
+3. In `modules/hosts/mm-nixos/mm-nixos.nix` set `custom.tpmUnlock.enable = true;` and
    `luksDevice` to the `luks-...` name from step 1. Then `nh os switch`.
 
 4. Enroll the TPM, bound to PCR 7 and to PCR 15 being zero:
