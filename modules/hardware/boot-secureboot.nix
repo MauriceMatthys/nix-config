@@ -55,6 +55,7 @@
               done
             '';
           };
+          initrd.systemd.storePaths = [ "${pkgs.kbd}/bin/setleds" ];
         };
 
         environment.systemPackages = with pkgs; [
