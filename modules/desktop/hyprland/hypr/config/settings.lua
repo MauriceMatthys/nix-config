@@ -25,6 +25,7 @@ hl.config({
 	input = {
 		kb_layout = "us",
 		accel_profile = "flat", -- no mouse acceleration
+		numlock_by_default = true,
 	},
 	misc = {
 		focus_on_activate = false,
