@@ -10,7 +10,6 @@
     networking
     security
     ssh
-    openssh-server
     shell
     git
     cli-base

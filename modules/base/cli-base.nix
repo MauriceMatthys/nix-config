@@ -28,6 +28,9 @@
 
         # networking
         dnsutils
+
+        # cloud storage
+        rclone
       ];
     };
 }

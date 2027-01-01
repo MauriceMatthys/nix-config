@@ -15,8 +15,7 @@
         services.greetd = {
           enable = true;
           useTextGreeter = true;
-          settings.default_session.command =
-            "${pkgs.tuigreet}/bin/tuigreet --time --remember --asterisks --cmd start-hyprland";
+          settings.default_session.command = "${pkgs.tuigreet}/bin/tuigreet --time --remember --asterisks --cmd start-hyprland";
         };
 
         # Unlock the GNOME keyring with the login password.
